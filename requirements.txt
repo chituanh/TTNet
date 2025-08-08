@@ -1,0 +1,10 @@
+tensorflow>=2.10,<3
+keras>=2.10,<3
+keras-vggface>=0.6
+scikit-image>=0.20
+numpy>=1.23
+matplotlib>=3.6
+pandas>=1.5
+scikit-learn>=1.2
+jupyter
+ipykernel
